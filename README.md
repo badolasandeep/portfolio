@@ -1,9 +1,30 @@
-# Portfolio
-Reference project by Simplestack Technologies.
-
 ## Contributing Guide
 
-Follow the steps below to fork the repository, make changes, and raise a pull request.
+Follow the steps below to fork the repository, add your project, and raise a pull request.
+
+---
+
+### 📁 Project Structure Requirement
+
+- Each developer must add their project inside a **separate folder**
+- Folder naming format:
+  - `project_1`
+  - `project_2`
+  - `project_3`
+  - or a meaningful name like `project-portfolio`, `project-ecommerce`
+- Do **not** modify or overwrite existing project folders
+- Keep all your project files inside your folder only
+
+Example:
+```
+portfolio/
+│
+├── project_1/
+├── project_2/
+├── your-project-folder/
+```
+
+---
 
 ### 1. Fork the Repository
 Go to:
@@ -31,20 +52,31 @@ git remote -v
 
 ### 4. Create a New Branch
 ```bash
-git checkout -b feature/your-feature-name
+git checkout -b feature/your-project-name
 ```
 
 ---
 
-### 5. Make Changes and Commit
+### 5. Add Your Project
+
+- Create a new folder inside the repo:
+```bash
+mkdir project_yourname
+```
+
+- Copy your complete project inside this folder
+
+---
+
+### 6. Commit Your Changes
 ```bash
 git add .
-git commit -m "Add: short description of your changes"
+git commit -m "Add: <your-project-name> project"
 ```
 
 ---
 
-### 6. Sync with Latest Changes
+### 7. Sync with Latest Changes
 ```bash
 git fetch upstream
 git rebase upstream/main
@@ -52,14 +84,14 @@ git rebase upstream/main
 
 ---
 
-### 7. Push Changes to Your Fork
+### 8. Push Changes to Your Fork
 ```bash
-git push origin feature/your-feature-name
+git push origin feature/your-project-name
 ```
 
 ---
 
-### 8. Create a Pull Request
+### 9. Create a Pull Request
 - Go to your fork:
   https://github.com/<your-username>/portfolio
 - Click **Compare & pull request**
@@ -69,6 +101,7 @@ git push origin feature/your-feature-name
 ---
 
 ### Notes
-- Always create a new branch for your work
-- Keep your fork updated with upstream changes
+- Each project must be inside its **own folder**
+- Do not push files directly to the root directory
+- Do not modify other developers' folders
 - Write clear and meaningful commit messages
