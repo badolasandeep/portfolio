@@ -1,4 +1,4 @@
-# portfolio
+# Portfolio
 Reference project by Simplestack Technologies.
 
 ## Contributing Guide
