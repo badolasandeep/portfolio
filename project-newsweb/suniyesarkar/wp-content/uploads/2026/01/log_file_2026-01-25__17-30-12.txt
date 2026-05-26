@@ -1,0 +1,74 @@
+
+---Upload files---
+Content file was not uploaded. Error: No file provided.
+
+---Upload files---
+Customizer file was not uploaded. Error: No file provided.
+
+---Upload files---
+Redux file was not uploaded. Error: No file provided.
+
+---Upload files---
+The import files were successfully uploaded!
+Initial max execution time = 360
+Files info:
+Site URL = https://suniyesarkar.com
+Data file = not defined!
+Widget file = /home/u542359992/domains/suniyesarkar.com/public_html/wp-content/uploads/2026/01/widgets.wie
+Customizer file = not defined!
+Redux files:
+not defined!
+
+---Importing widgets---
+Header Right Widgets Area : 
+
+Adore Widget: Header Posts Widget - No Title - Imported
+
+Header Left Widgets Area : 
+
+Adore Widget: Header Posts Widget - No Title - Imported
+
+Primary Widgets Area : 
+
+Adore Widget: Express List Widget - Worldview Report - Imported
+Adore Widget: Posts Carousel Widget - Flashy News - Imported
+Adore Widget: Latest Posts Widget - International News - Imported
+Adore Widget: Featured Posts Widget - Featured News - Imported
+Adore Widget: Posts Carousel Widget - Global News - Imported
+Adore Widget: Most Read Widget - Spotlight News - Imported
+
+Secondary Widgets Area : 
+
+Adore Widget: Featured Posts Widget - Prime News - Imported
+Adore Widget: Latest Posts Widget - Express News - Imported
+Adore Widget: Posts Carousel Widget - Rapid News - Imported
+Adore Widget: Social Widget - Follow Us On: - Imported
+
+Above Footer Widgets Area : 
+
+Adore Widget: Latest Posts Widget - National News - Imported
+Adore Widget: Most Read Widget - Must Read News - Imported
+Adore Widget: Posts Carousel Widget - Global News - Imported
+
+Footer Widget Area 1 : 
+
+Block - No Title - Imported
+Block - No Title - Imported
+Adore Widget: Social Widget - Follow Us On: - Imported
+
+Footer Widget Area 2 : 
+
+Adore Widget: Featured Posts Widget - Featured News - Imported
+
+Footer Widget Area 3 : 
+
+Adore Widget: Featured Posts Widget - Brief Bytes - Imported
+
+Footer Widget Area 4 : 
+
+Adore Widget: Posts Carousel Widget - Snippet News - Imported
+
+
+
+---ocdi/after_import---
+
